@@ -24,8 +24,8 @@ const Dashboard = () => {
         // Fetch both Orders and Products at the same time
         const fetchData = async () => {
             try {
-                const ordersRes = await axios.get('/api/orders');
-                const productsRes = await axios.get('/api/products');
+              const ordersRes = await axios.get('https://inventory-backend-cdaz.onrender.com/api/orders');
+              const productsRes = await axios.get('https://inventory-backend-cdaz.onrender.com/api/products');
                 
                 setOrders(ordersRes.data.orders);
                 setProducts(productsRes.data.products);

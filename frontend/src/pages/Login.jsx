@@ -11,7 +11,7 @@ const Login = () => {
     const handleLogin = async (e) => {
         e.preventDefault();
         try {
-            const res = await axios.post('/api/auth/login', { email, password });
+         const res = await axios.post('https://inventory-backend-cdaz.onrender.com/api/auth/login', { email, password });
             
             // 1. Save the "ID Card" (Token) to browser storage
             localStorage.setItem('token', res.data.token);

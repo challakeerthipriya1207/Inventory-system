@@ -14,7 +14,7 @@ const NewOrder = () => {
     const handleOrder = async () => {
         try {
             setMessage("Processing Order...");
-            const response = await axios.post('/api/orders', {
+             const response = await axios.post('https://inventory-backend-cdaz.onrender.com/api/orders', {
                 userId: userId,
                 items: cart
             });
